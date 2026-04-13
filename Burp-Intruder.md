@@ -1,8 +1,8 @@
-Step 1: I opened Burp Suite and navigated to Burps built in browser. I typed 'http://\<Target IP\>/admin' in the browser with intercept on.
+Step 1: I opened Burp Suite and navigated to Burps built in browser. I typed 'http://\<Target IP\>/admin' in the browser with intercept on.                                                                                                                                                     
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/7f01a245-6685-4aba-9a58-7e032098e0fb" />
 <br><br>
 
+Step 2:  I right clicked on the request and selected 'Send to Intruder.'
+<img width="922" height="617" alt="image" src="https://github.com/user-attachments/assets/a69285e9-aee0-4426-803b-94c72657ed84" />
+<br><br>
 
-                                                                                                                                                       
-<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/7f01a245-6685-4aba-9a58-7e032098e0fb" />
-
-Step 2: 
