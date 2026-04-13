@@ -1,4 +1,5 @@
-Step 1: I opened Burp Suite and navigated to Burps built in browser. I typed 'http://\<Target IP\>/admin' in the browser with intercept on.\
+Step 1: I opened Burp Suite and navigated to Burps built in browser. I typed 'http://\<Target IP\>/admin' in the browser with intercept on.
+&nbsp;
 
 
                                                                                                                                                        
