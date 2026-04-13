@@ -18,12 +18,12 @@
 <img width="640" height="385" alt="image" src="https://github.com/user-attachments/assets/4ea766c6-da25-4b9f-bfcd-a36912695db5" />
 <br><br>
 
-Step 5: I navigate to settings and scroll down to Grep - Match. I clear all the flags in Grep - Match and add '200 OK.'
+**Step 5: I navigate to settings and scroll down to Grep - Match. I clear all the flags in Grep - Match and add '200 OK.'**
 
 <img width="638" height="473" alt="image" src="https://github.com/user-attachments/assets/3d021331-9ab5-4088-9408-4527bc6a1eb0" />
 <br><br>
 
-Step 6: I ran the attack and found the flag in '2010.html'
+**Step 6: I ran the attack and found the flag in '2010.html'**
 
 <img width="1140" height="722" alt="image" src="https://github.com/user-attachments/assets/08ee4899-773b-4391-8c75-5d2d3ccc1037" />
 
