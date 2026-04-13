@@ -1,3 +1,3 @@
 ### Web Proxies
 
-**Burp Intruder: https://github.com/lillianbrasier/Hack-the-Box.wiki.git**
+**Burp Intruder: https://github.com/lillianbrasier/Hack-the-Box/wiki/Burp-Intruder**
