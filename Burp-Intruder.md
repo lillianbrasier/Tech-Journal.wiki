@@ -3,6 +3,6 @@ Step 1: I opened Burp Suite and navigated to Burps built in browser. I typed 'ht
 <br><br>
 
 Step 2:  I right clicked on the request and selected 'Send to Intruder.'
-<img width="922" height="617" alt="image" src="https://github.com/user-attachments/assets/a69285e9-aee0-4426-803b-94c72657ed84" />
+<img width="600" height="420" alt="image" src="https://github.com/user-attachments/assets/a69285e9-aee0-4426-803b-94c72657ed84" />
 <br><br>
 
