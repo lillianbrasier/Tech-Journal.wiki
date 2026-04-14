@@ -15,12 +15,12 @@
 
 **Step 4: I add the processor type as 'MD5 Hash' because the cookie was generated using MD5 Hash.**
 
-<img width="1111" height="811" alt="image" src="https://github.com/user-attachments/assets/41c8d311-f977-4ed9-964f-07a4e8b78221" />
+<img width="800" height="580" alt="image" src="https://github.com/user-attachments/assets/41c8d311-f977-4ed9-964f-07a4e8b78221" />
 <br><br>
 
 **Step 5: I run the attack and look for a response with a longer byte size.**
 
-<img width="1278" height="781" alt="image" src="https://github.com/user-attachments/assets/9e580369-cc3d-4e5e-9a55-4e8d7bbef28f" />
+<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/9e580369-cc3d-4e5e-9a55-4e8d7bbef28f" />
 
 
 
