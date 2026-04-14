@@ -9,7 +9,6 @@
 * **In-scope items:** Specific URLs, hosts, or IP addresses you are actively testing. Defined in the "Target" -> "Scope" tab by adding URL prefixes (e.g., https://example.com).
 * **Out-of-scope:** All other traffic.
 **Crawl and Audit Option:** perform two types of scans: A Passive Vulnerability Scan and an Active Vulnerability Scan
-<br><br>
 **A Web Crawler:** Maps out a website by accessing any links found in its pages, accessing any forms, and examining any requests it makes. Here, we get a look at all publicly accessible data in a single place.
 <br><br>
 **A Crawl scan:** Only follows and maps links found in the page we specified, and any pages found on it. It does not perform a fuzzing scan to identify pages that are never referenced (however that can be done using Burp Intruder or Content Discovery, and then added to scope).
