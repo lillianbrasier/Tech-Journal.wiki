@@ -17,12 +17,21 @@
 <br><br>
 **Passive Vulnerability Scan:** Tries to identify potential vulnerabilities by analyzing the source of pages of previously visited in the target/scope without sending any new requests. A level of Confidence for each identified vulnerability is provided by the Burp Scanner. To start a Passive Scan right-click on a target in (Target>Site map) or a request in Burp Proxy History and select 'Do passive scan' or 'Passively scan this target'. 
 <br><br>
-Active Vulnerability Scan: 
+Active Vulnerability Scan: To start an Active Scan we can right-click on a request in Burp Proxy History or (Target > Site map) and select ‘Do active scan.’ We can also configure an active scan by selecting the ‘New Scan’ button in the ‘Dashboard’ tab and run a scan on our scope. We can view the requests Burp is making via the Logger tab. An Active Scan will do the following:
   1. It starts by running a Crawl and a web fuzzer (like dirbuster/ffuf) to identify all possible pages
   2. It runs a Passive Scan on all identified pages
   3. It checks each of the identified vulnerabilities from the Passive Scan and sends requests to verify them
   4. It performs a JavaScript analysis to identify further potential vulnerabilities
   5. It fuzzes various identified insertion points and parameters to look for common vulnerabilities like XSS, Command Injection, SQL Injection, and other common web vulnerabilities
+
+<br><br>
+**Audit configurations:** Allows us to select what vulneraries we wish to scan for (defaults to all), where the payloads will be inserted by the scanner, and much more.
+
+**Reporting:** Go to (Target>Site map), right-click on our target, and select (Issue>Report issues for this host). Export the report and open it from a web browser. 
+
+<img width="600" height="180" alt="image" src="https://github.com/user-attachments/assets/00c81636-7afd-4516-af31-8a6a2ece248b" />
+
+
 
 
 
