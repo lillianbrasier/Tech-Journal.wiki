@@ -10,7 +10,7 @@
 
 **Step 3: I select the cookie and click 'Add' to add a payload. I add the wordlist located at /usr/share/seclists/Usernames/top-usernames-shortlist.txt as the payload. This wordlist contains a list of usernames.**
 
-<img width="1117" height="806" alt="image" src="https://github.com/user-attachments/assets/4a014d81-4ffe-41b5-be23-844698828095" />
+<img width="800" height="580" alt="image" src="https://github.com/user-attachments/assets/4a014d81-4ffe-41b5-be23-844698828095" />
 <br><br>
 
 **Step 4: I add the processor type as 'MD5 Hash' because the cookie was generated using MD5 Hash.**
