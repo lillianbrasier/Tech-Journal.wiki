@@ -29,7 +29,7 @@ Active Vulnerability Scan: To start an Active Scan we can right-click on a reque
 
 **Reporting:** Go to (Target>Site map), right-click on our target, and select (Issue>Report issues for this host). Export the report and open it from a web browser. 
 
-<img width="600" height="180" alt="image" src="https://github.com/user-attachments/assets/00c81636-7afd-4516-af31-8a6a2ece248b" />
+<img width="600" height="220" alt="image" src="https://github.com/user-attachments/assets/00c81636-7afd-4516-af31-8a6a2ece248b" />
 
 
 
