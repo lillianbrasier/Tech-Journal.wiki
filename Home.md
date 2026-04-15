@@ -8,4 +8,5 @@
 ### Character Encoding Standards
 
 * **ASCII: https://github.com/lillianbrasier/Tech-Journal/wiki/ASCII**
+* **Unicode: https://github.com/lillianbrasier/Tech-Journal/wiki/Unicode**
 
