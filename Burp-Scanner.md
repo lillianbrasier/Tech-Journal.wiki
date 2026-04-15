@@ -1,4 +1,5 @@
-**Burp Scanner:** A Pro-Only tool that can be used to scan for a variety of web vulnerabilities.
+Burp Scanner is a Pro-Only tool that can be used to scan for a variety of web vulnerabilities. Burp Scanner handles virtually any target. Advanced features such as state management and automated logins enable it to deal with the challenges that scanning modern web applications can pose. Although the actions taken during a scan vary depending on target and configuration, scans generally comprise two key phases: crawling and auditing. 
+
 <br><br>
 **Proxy History Scan:** In Proxy History we can right-click on a specific request and select 'Scan' to configure the scan before its run, or if we'd rather quickly start a scan we can select 'Passive/Active Scan' to be run with default configurations.
 <br><br>
@@ -11,7 +12,9 @@
 
 **Crawl and Audit Option:** perform two types of scans: A Passive Vulnerability Scan and an Active Vulnerability Scan
 <br><br>
-**A Web Crawler:** Maps out a website by accessing any links found in its pages, accessing any forms, and examining any requests it makes. Here, we get a look at all publicly accessible data in a single place.
+**A Web Crawler:** Burp Scanner navigates around the application in largely the same way that a human would. It maps out a website by following links, submits forms, and logs in where necessary.  Here, we get a look at all publicly accessible data in a single place. 
+<br><br>
+**Auditing:** The scanner analyzes the application's traffic and behavior to identify security vulnerabilities and other issues. Burp Scanner sends a series of requests to the application and examines the results. It uses the information obtained in the crawl phase to determine the most efficient way to work.
 <br><br>
 **A Crawl scan:** Only follows and maps links found in the page we specified, and any pages found on it. It does not perform a fuzzing scan to identify pages that are never referenced (however that can be done using Burp Intruder or Content Discovery, and then added to scope).
 <br><br>
