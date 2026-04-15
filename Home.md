@@ -7,3 +7,5 @@
 <br><br>
 ### Unicode
 
+* **ASCII: https://github.com/lillianbrasier/Tech-Journal/wiki/ASCII**
+
