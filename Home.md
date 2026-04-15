@@ -1,7 +1,6 @@
 ### Web Proxies
 
-* **Burp Intruder: https://github.com/lillianbrasier/Hack-the-Box/wiki/Burp-Intruder**
-* **Burp Scanner: https://github.com/lillianbrasier/Hack-the-Box/wiki/Burp-Scanner**
+* **Burp Suite: https://github.com/lillianbrasier/Tech-Journal/wiki/Burp-Suite**
 * **Zap Fuzzer: https://github.com/lillianbrasier/Hack-the-Box/wiki/ZAP-Fuzzer**
 
 <br><br>
