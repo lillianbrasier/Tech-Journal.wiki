@@ -1,7 +1,7 @@
 ### Web Proxies
 
 * **Burp Suite: https://github.com/lillianbrasier/Tech-Journal/wiki/Burp-Suite**
-* **Zap Fuzzer: https://github.com/lillianbrasier/Hack-the-Box/wiki/ZAP-Fuzzer**
+* **OWASP ZAP: https://github.com/lillianbrasier/Tech-Journal/wiki/OWASP-ZAP**
 
 <br><br>
 ### Character Encoding Standards
