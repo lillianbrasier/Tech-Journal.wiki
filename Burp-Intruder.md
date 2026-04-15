@@ -1,4 +1,4 @@
-Burp Intruder is similarly to Burp Repeater at a broader extent. It grants users the means to send multiple parallel HTTP requests with changes to specified request variables.
+Burp Intruder is a tool for automating customized attacks against web applications. It enables you to configure attacks that send the same HTTP request over and over again, inserting different payloads into predefined positions each time.
 <br><br>
 
 **Step 1: I opened Burp Suite and navigated to Burps built in browser. I typed 'http://\<Target IP\>/admin' in the browser with intercept on.**                                                                                                                                        
