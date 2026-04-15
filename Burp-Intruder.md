@@ -1,5 +1,5 @@
-Bur Intruder is similarly to Burp Repeater at a broader extent, grants users the means to send multiple parallel HTTP requests with changes to specified request variables.
-
+Burp Intruder is similarly to Burp Repeater at a broader extent, grants users the means to send multiple parallel HTTP requests with changes to specified request variables.
+<br><br>
 
 **Step 1: I opened Burp Suite and navigated to Burps built in browser. I typed 'http://\<Target IP\>/admin' in the browser with intercept on.**                                                                                                                                        
  
