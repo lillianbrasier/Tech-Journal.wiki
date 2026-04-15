@@ -27,7 +27,7 @@ Burp Scanner is a Pro-Only tool that can be used to scan for a variety of web vu
   4. It performs a JavaScript analysis to identify further potential vulnerabilities
   5. It fuzzes various identified insertion points and parameters to look for common vulnerabilities like XSS, Command Injection, SQL Injection, and other common web vulnerabilities
 
-<br><br>
+
 **Audit configurations:** Allows us to select what vulneraries we wish to scan for (defaults to all), where the payloads will be inserted by the scanner, and much more.
 
 **Reporting:** Go to (Target>Site map), right-click on our target, and select (Issue>Report issues for this host). Export the report and open it from a web browser. 
