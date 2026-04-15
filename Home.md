@@ -5,7 +5,7 @@
 * **Zap Fuzzer: https://github.com/lillianbrasier/Hack-the-Box/wiki/ZAP-Fuzzer**
 
 <br><br>
-### Unicode
+### Character Encoding Standards
 
 * **ASCII: https://github.com/lillianbrasier/Tech-Journal/wiki/ASCII**
 
