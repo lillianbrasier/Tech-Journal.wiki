@@ -13,3 +13,10 @@
 <br><br>
 ### Data Encoding Formats
 * **Base64: https://github.com/lillianbrasier/Tech-Journal/wiki/Base64**
+
+<br><br>
+### File Permissions
+* Permission Categories (Who)
+* Permission Types (What)
+* Representing Permissions
+* Modifying Permissions
