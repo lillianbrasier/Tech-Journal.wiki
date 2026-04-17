@@ -20,22 +20,22 @@ def
 <br><br>
 **Step 1:** I start by opening ZAP's configured browser and navigating to 'http://\<Target IP>\/' with ZAP's intercept on.
 
-<img width="798" height="460" alt="image" src="https://github.com/user-attachments/assets/4cd7c58a-a37a-44cd-b1f8-98b262cf8534" />
+<img width="443" height="190" alt="image" src="https://github.com/user-attachments/assets/c4ebee2f-483a-49fc-a1d1-43c6171ff03b" />
 <br><br>
 
 Step 2: Next I 'Step' all of the requests and navigate to History. I right-clicked the first request and selected Attack>Spider.
 
-<img width="1103" height="806" alt="image" src="https://github.com/user-attachments/assets/c50ab79b-b5f6-40ae-bc57-ccb9603b2915" />
+<img width="1306" height="867" alt="image" src="https://github.com/user-attachments/assets/1aff8449-b73b-44cd-b891-df8cb7ac311f" />
 <br><br>
 
 Step 3: I finished up my Spider scan which mapped out the website and tested for vulnerabilities.
 
-<img width="443" height="190" alt="image" src="https://github.com/user-attachments/assets/64e70c3a-4ac0-4b3d-ae06-2dff5ee3f186" />
+<img width="635" height="327" alt="image" src="https://github.com/user-attachments/assets/c8954ead-8ece-4a73-a72d-5d33c2bead0b" />
 <br><br>
 
-**Step 4:** I right-click on the same request and selected Attack>Active Scan.
+**Step 4:** I right-click on the website under Sites and selected Attack>Active Scan.
 
-<img width="1491" height="867" alt="image" src="https://github.com/user-attachments/assets/f2305caa-684e-4ec4-ab62-e667358add8c" />
+<img width="1148" height="795" alt="image" src="https://github.com/user-attachments/assets/d2042ade-a99e-4f73-99b9-6bcad4fd8c6f" />
 <br><br>
 
 **Step 5:** I run an Active Scan before navigating to Alerts and finding two high severity alerts: 
