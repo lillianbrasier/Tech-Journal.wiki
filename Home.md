@@ -10,3 +10,5 @@
 * **Unicode: https://github.com/lillianbrasier/Tech-Journal/wiki/Unicode**
 * **UTF-8: https://github.com/lillianbrasier/Tech-Journal/wiki/UTF%E2%80%908**
 
+<br><br>
+### Data Encoding Formats
