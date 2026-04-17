@@ -17,3 +17,4 @@
 <br><br>
 ### File Permissions
 * **Linux File Permissions: https://github.com/lillianbrasier/Tech-Journal/wiki/Linux-File-Permissions**
+* **Windows File Permissions: https://github.com/lillianbrasier/Tech-Journal/wiki/Windows-File-Permissions**
