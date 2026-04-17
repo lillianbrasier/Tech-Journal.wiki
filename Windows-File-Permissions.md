@@ -9,10 +9,17 @@
 <br><br>
 ### Changing Permissions via Command Prompt (icacls)
 
-* Grant Full Control: icacls "C:\path\to\file" /grant Username:F
-* Grant Read/Execute (with Inheritance): icacls "C:\folder" /grant Username:(OI)(CI)RX
-* Deny Write Access: icacls "C:\folder" /deny Username:W
+**Key Permission Components:**
+* **Basic Rights:** F (Full), M (Modify), RX (Read/Execute), R (Read), W (Write).
+* **Inheritance:** OI (Object Inherit), CI (Container Inherit)
+    * **OI (Object Inherit):** This flag ensures that files created within the directory will inherit the specified permissions. In technical terms, "objects" refer to non-container items like files.
+    * **CI (Container Inherit):** This flag ensures that subdirectories (folders) created within the parent directory will inherit the permissions. "Containers" refer to items that can hold other items, such as folders.
 
-* Remove Permission: icacls "C:\path\to\file" /remove Username
+**Common icacls Command Examples:**
+* **Grant Full Control:** icacls "C:\path\to\file" /grant Username:F
+* **Grant Read/Execute (with Inheritance):** icacls "C:\folder" /grant Username:(OI)(CI)RX
+* **Deny Write Access:** icacls "C:\folder" /deny Username:W
+* **Reset Permissions (Inherit from Parent):** icacls "C:\folder" /reset /t /c
+* **Remove Permission:** icacls "C:\path\to\file" /remove Username
 
 
