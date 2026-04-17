@@ -11,7 +11,7 @@ Base64 encoding works by reading the input 6 bits at a time, converting that to 
 <img width="698" height="191" alt="image" src="https://github.com/user-attachments/assets/02fd1ac3-3a08-432d-a42f-8d15bff3c8ef" />
 <br><br>
 
-### Base64 Encoding
+### Base64 Decoding
 
 To decode a Base64 encoded string we just reverse the process:
 
