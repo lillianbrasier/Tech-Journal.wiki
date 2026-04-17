@@ -26,7 +26,7 @@ OWASP ZAP (Zed Attack Proxy) Spider and Active Scanner are automated tools for w
 
 Step 2: Next I 'Step' all of the requests and navigate to History. I right-clicked on the first request and selected Attack>Spider.
 
-<img width="700" height="567" alt="image" src="https://github.com/user-attachments/assets/1aff8449-b73b-44cd-b891-df8cb7ac311f" />
+<img width="740" height="567" alt="image" src="https://github.com/user-attachments/assets/1aff8449-b73b-44cd-b891-df8cb7ac311f" />
 <br><br>
 
 Step 3: I finished up my Spider scan which mapped out the website and tested for vulnerabilities.
