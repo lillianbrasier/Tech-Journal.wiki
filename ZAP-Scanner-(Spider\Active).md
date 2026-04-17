@@ -36,7 +36,7 @@ Step 3: I finished up my Spider scan which mapped out the website and tested for
 
 **Step 4:** I right-click on the website under Sites and selected Attack>Active Scan.
 
-<img width="1148" height="795" alt="image" src="https://github.com/user-attachments/assets/d2042ade-a99e-4f73-99b9-6bcad4fd8c6f" />
+<img width="800" height="595" alt="image" src="https://github.com/user-attachments/assets/d2042ade-a99e-4f73-99b9-6bcad4fd8c6f" />
 <br><br>
 
 **Step 5:** I run an Active Scan before navigating to Alerts and finding three high severity alerts. I select the Remote OS Command Injection and take a look at the URL: 
