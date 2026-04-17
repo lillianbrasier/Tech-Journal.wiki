@@ -16,7 +16,4 @@
 
 <br><br>
 ### File Permissions
-* Permission Categories (Who)
-* Permission Types (What)
-* Representing Permissions
-* Modifying Permissions
+* **Linux File Permissions: https://github.com/lillianbrasier/Tech-Journal/wiki/Linux-File-Permissions**
