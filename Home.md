@@ -12,3 +12,4 @@
 
 <br><br>
 ### Data Encoding Formats
+* **Base64: https://github.com/lillianbrasier/Tech-Journal/wiki/Base64**
