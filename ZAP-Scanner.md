@@ -30,7 +30,7 @@ Step 2: Next I 'Step' all of the requests and navigate to History. I right-click
 
 Step 3: I finished up my Spider scan which mapped out the website and tested for vulnerabilities.
 
-<img width="1103" height="806" alt="image" src="https://github.com/user-attachments/assets/25c7f050-170a-42b7-a20f-ce51c9030373" />
+<img width="443" height="190" alt="image" src="https://github.com/user-attachments/assets/64e70c3a-4ac0-4b3d-ae06-2dff5ee3f186" />
 <br><br>
 
 **Step 4:** I right-click on the same request and selected Attack>Active Scan.
