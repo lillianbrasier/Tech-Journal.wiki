@@ -41,7 +41,7 @@ Step 3: I finished up my Spider scan which mapped out the website and tested for
 
 **Step 5:** I run an Active Scan before navigating to Alerts and finding three high severity alerts. I select the Remote OS Command Injection and take a look at the URL: 
 
-<img width="1241" height="827" alt="image" src="https://github.com/user-attachments/assets/307a2eee-d99c-400b-8868-430cce0b97ab" />
+<img width="800" height="627" alt="image" src="https://github.com/user-attachments/assets/307a2eee-d99c-400b-8868-430cce0b97ab" />
 <br><br>
 
 Step 6: I copy and past the URL into a web browser. I change the command to cat /flag.txt and get the flag.
