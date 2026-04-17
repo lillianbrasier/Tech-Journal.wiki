@@ -18,13 +18,13 @@ OWASP ZAP (Zed Attack Proxy) Spider and Active Scanner are automated tools for w
 <br><br>
 
 ### **I ran ZAP Scanner on a target to identify directories and potential vulnerabilities.**
-<br><br>
+
 **Step 1:** I start by opening ZAP's configured browser and navigating to 'http://\<Target IP>\/' with ZAP's intercept on.
 
 <img width="443" height="190" alt="image" src="https://github.com/user-attachments/assets/c4ebee2f-483a-49fc-a1d1-43c6171ff03b" />
 <br><br>
 
-Step 2: Next I 'Step' all of the requests and navigate to History. I right-clicked the first request and selected Attack>Spider.
+Step 2: Next I 'Step' all of the requests and navigate to History. I right-clicked on the first request and selected Attack>Spider.
 
 <img width="1306" height="867" alt="image" src="https://github.com/user-attachments/assets/1aff8449-b73b-44cd-b891-df8cb7ac311f" />
 <br><br>
