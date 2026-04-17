@@ -1,4 +1,4 @@
-def
+OWASP ZAP (Zed Attack Proxy) Spider and Active Scanner are automated tools for web application security testing. The Spider discovers resources (URLs) on a site by crawling links, while the Active Scan crawls, then actively sends malicious payloads to discover vulnerabilities.
 
 **ZAP Spider:** Used to automatically crawl web applications, discovering new URLs, links, and resources to map the site's structure for security testing. To start a Spider scan on any website, we can locate a request from our History tab and select (Attack>Spider) from the right-click menu.
   * **Scope:** The Scope is the set of URLs ZAP will test if we start a generic scan, and it can be customized by us to scan multiple websites and URLs. ZAP may tell us that the current website is not in our scope, and will ask us to automatically add it to the scope before starting the scan.
