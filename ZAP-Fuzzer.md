@@ -1,3 +1,6 @@
+The ZAP Fuzzer is a Zed Attack Proxy (ZAP) tool designed for manual security testing, enabling users to send large volumes of unexpected, invalid, or randomized data (payloads) to web application parameters to identify vulnerabilities like SQL injection, cross-site scripting (XSS), or authentication flaws.
+<br><br>
+
 **Step 1: I opened ZAP and navigated to ZAP's browser before typing http://\<Target IP\>/skills with intercept on.**
 
 <img width="530" height="377" alt="image" src="https://github.com/user-attachments/assets/c65d02a5-0e00-4b04-a88d-31fcd429c56d" />
