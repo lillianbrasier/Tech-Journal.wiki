@@ -24,12 +24,12 @@ OWASP ZAP (Zed Attack Proxy) Spider and Active Scanner are automated tools for w
 <img width="443" height="190" alt="image" src="https://github.com/user-attachments/assets/c4ebee2f-483a-49fc-a1d1-43c6171ff03b" />
 <br><br>
 
-Step 2: Next I 'Step' all of the requests and navigate to History. I right-clicked on the first request and selected Attack>Spider.
+**Step 2:** Next I 'Step' all of the requests and navigate to History. I right-clicked on the first request and selected Attack>Spider.
 
 <img width="740" height="567" alt="image" src="https://github.com/user-attachments/assets/1aff8449-b73b-44cd-b891-df8cb7ac311f" />
 <br><br>
 
-Step 3: I finished up my Spider scan which mapped out the website and tested for vulnerabilities.
+**Step 3:** I finished up my Spider scan which mapped out the website and tested for vulnerabilities.
 
 <img width="635" height="327" alt="image" src="https://github.com/user-attachments/assets/c8954ead-8ece-4a73-a72d-5d33c2bead0b" />
 <br><br>
@@ -44,6 +44,6 @@ Step 3: I finished up my Spider scan which mapped out the website and tested for
 <img width="800" height="627" alt="image" src="https://github.com/user-attachments/assets/307a2eee-d99c-400b-8868-430cce0b97ab" />
 <br><br>
 
-Step 6: I copy and past the URL into a web browser. I change the command to cat /flag.txt and get the flag.
+**Step 6:** I copy and past the URL into a web browser. I change the command to cat /flag.txt and get the flag.
 
 <img width="821" height="443" alt="image" src="https://github.com/user-attachments/assets/4bf74825-dd73-499a-8f8a-0aeedf4c169f" />
