@@ -20,5 +20,5 @@
 <br><br>
 ### Hashing
 
-* Hashing:
+* **Hashing: https://github.com/lillianbrasier/Tech-Journal/wiki/Hashing**
 
