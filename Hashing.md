@@ -2,7 +2,7 @@ A cryptographic hash is a mathematical algorithm that maps data of any size to a
 
 ### **Core Properties of Cryptographic Hashes**
 * **One-way (Preimage Resistance):** A hash function is computationally infeasible to reverse. Given a hash string, you cannot reconstruct the original data.
-* **Deterministic:** The same input (document, file, string) will always produce the exact same output hash, provided the same algorithm is used.
+* **Deterministic:** A hash function always produces the exact same output (hash value) every time it is given the same input, regardless of when or where it is calculated.
 * **Collision-Resistant:** It is practically impossible to find two distinct inputs that produce the same hash value.
 * **Avalanche Effect:** A tiny modification (e.g., changing a single bit or newline) in the input produces a drastically different, unpredictable output hash.
 <br><br>
