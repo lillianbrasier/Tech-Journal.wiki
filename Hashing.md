@@ -18,3 +18,4 @@ Even if the content appears identical, hashes can differ due to metadata or form
 * **Line Endings (CRLFs):** Files saved on Windows (CRLF) vs. Linux/macOS (LF) often hold different, hidden, line-ending characters.
 * **File Metadata:** Changes to file creation dates, modification dates, or permissions can change the file's data.
 * **File Formats:** Embedding the same text inside a .txt file versus a .docx file results in different binary data, and therefore, different hashes.
+* **Collision Attacks**: A cryptographic exploit that finds two distinct inputs producing the same hash value (a "hash collision"). By generating a legitimate file and a malicious file with identical signatures, attackers can bypass digital signatures and data integrity checks, substituting trusted content for malicious content without detection.
