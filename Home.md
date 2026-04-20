@@ -21,4 +21,5 @@
 ### Hashing
 
 * **Hashing: https://github.com/lillianbrasier/Tech-Journal/wiki/Hashing**
+* **SHA-256: https://github.com/lillianbrasier/Tech-Journal/wiki/SHA%E2%80%90256**
 
