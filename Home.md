@@ -24,4 +24,7 @@
 * **SHA-256: https://github.com/lillianbrasier/Tech-Journal/wiki/SHA%E2%80%90256**
 * **MD5: https://github.com/lillianbrasier/Tech-Journal/wiki/MD5**
 * **SHA-1: https://github.com/lillianbrasier/Tech-Journal/wiki/SHA%E2%80%901**
+<br><br>
+### Malicious Attacks
 
+* **PHP Web Shells: https://github.com/lillianbrasier/Tech-Journal/wiki/PHP-Web-Shells**
