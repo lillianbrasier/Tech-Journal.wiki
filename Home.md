@@ -32,3 +32,4 @@
 ### Firewalls
 
 * **Firewall Rules: https://github.com/lillianbrasier/Tech-Journal/wiki/Firewall-Rules**
+* **Configuring Firewall Rules on Windows:**
