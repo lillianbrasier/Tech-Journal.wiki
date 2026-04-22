@@ -28,3 +28,7 @@
 ### Malicious Attacks
 
 * **PHP Web Shells: https://github.com/lillianbrasier/Tech-Journal/wiki/PHP-Web-Shells**
+<br><br>
+### Firewalls
+
+* **Firewall Rules: https://github.com/lillianbrasier/Tech-Journal/wiki/Firewall-Rules**
