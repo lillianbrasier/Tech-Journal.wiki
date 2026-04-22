@@ -33,3 +33,4 @@
 
 * **Firewall Rules: https://github.com/lillianbrasier/Tech-Journal/wiki/Firewall-Rules**
 * **Configuring Firewall Rules on Windows: https://github.com/lillianbrasier/Tech-Journal/wiki/Configuring-Firewall-Rules-on-Windows**
+* **Configuring Firewall Rules in Kali Linux: https://github.com/lillianbrasier/Tech-Journal/wiki/Configuring-Firewall-Rules-on-Windows**
