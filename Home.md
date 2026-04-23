@@ -41,3 +41,5 @@
 * **RDP: https://github.com/lillianbrasier/Tech-Journal/wiki/RDP**
 
 ### Tunneling Protocols
+
+* **VPN: https://github.com/lillianbrasier/Tech-Journal/wiki/VPN**
