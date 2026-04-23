@@ -38,4 +38,5 @@
 ### Protocols
 
 * **SSH: https://github.com/lillianbrasier/Tech-Journal/wiki/SSH**
+* **RDP: https://github.com/lillianbrasier/Tech-Journal/wiki/RDP**
 
