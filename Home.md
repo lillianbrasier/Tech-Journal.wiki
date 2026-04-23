@@ -47,4 +47,4 @@
 ### Encryption
 
 * **Asymmetric Encryption: https://github.com/lillianbrasier/Tech-Journal/wiki/Asymmetric-Encryption**
-* Symmetric encryption 
+* Symmetric Encryption: https://github.com/lillianbrasier/Tech-Journal/wiki/Symmetric-Encryption
