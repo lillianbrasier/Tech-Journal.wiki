@@ -23,5 +23,5 @@ SSH supports two primary methods for verifying user identity, often managed thro
 
 1. **On the Server:** Ensure the SSH service is installed and running. On Linux, use _sudo apt install openssh-server_ and start it with _sudo systemctl enable --now sshd_.
 2. On the Client:
-  * **Windows:** Use the built-in command line or a GUI tool like PuTTY.
-  * **Linux:** Use the terminal and the command: _ssh username@remote_host_ip_
+    * **Windows:** Use the built-in command line or a GUI tool like PuTTY.
+    * **Linux:** Use the terminal and the command: _ssh username@remote_host_ip_
