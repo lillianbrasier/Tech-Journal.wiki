@@ -36,5 +36,6 @@
 * **Configuring Firewall Rules in Kali Linux: https://github.com/lillianbrasier/Tech-Journal/wiki/Configuring-Firewall-Rules-on-Windows**
 <br><br>
 ### Protocols
-* 
+
+* **SSH: https://github.com/lillianbrasier/Tech-Journal/wiki/SSH**
 
