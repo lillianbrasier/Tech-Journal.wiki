@@ -25,7 +25,7 @@
 * **MD5: https://github.com/lillianbrasier/Tech-Journal/wiki/MD5**
 * **SHA-1: https://github.com/lillianbrasier/Tech-Journal/wiki/SHA%E2%80%901**
 <br><br>
-### Malicious Attacks
+### Tools that can be used maliciously 
 
 * **PHP Web Shells: https://github.com/lillianbrasier/Tech-Journal/wiki/PHP-Web-Shells**
 <br><br>
