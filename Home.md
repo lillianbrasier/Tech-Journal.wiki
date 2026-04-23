@@ -44,4 +44,5 @@
 
 * **VPN: https://github.com/lillianbrasier/Tech-Journal/wiki/VPN**
 <br><br>
-### Linux Tools
+### Encryption
+
